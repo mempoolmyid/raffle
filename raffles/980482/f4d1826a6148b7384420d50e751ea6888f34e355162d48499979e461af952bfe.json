@@ -1,0 +1,16 @@
+{
+ "type": "raffle-announcement",
+ "announcementId": "f4d1826a6148b7384420d50e751ea6888f34e355162d48499979e461af952bfe",
+ "drawBlockHeight": 980482,
+ "announcedAtHeight": 980480,
+ "announcedAtHash": "0000000000000000000115ee33eb378c2eae5930bb45995687d9b733089fbb1b",
+ "title": "SAMPLE RAFFLE AGAIN",
+ "participants": 10,
+ "participantsHash": "5ec4dbac9d095577718b137cb55d1e7a851916cda8a1e7baa360d15d0c6ca3c2",
+ "winnersCount": 1,
+ "prizes": [],
+ "configurationHash": "642570945f909dd4aee74618652b6ff5a1e14491f026cb00f63867d3b14743b1",
+ "archivedAt": "2026-12-16T23:58:13.696Z",
+ "archivedAtTipHeight": 980480,
+ "raffleCode": "MMID1.ZY1BT8JAFIT_ymbOj6SlVNq9rQpKpMYAiamEw1vZdje0W1NYiBj_u6nx5pzmy5fJfKGCRFEs7mMQzpCo2PWjnquqMaPzGIQPyC3K4IV2XpTBhyMIReeE8ifb-c-BuL-GgxOPDMIbO89W3Nkw0NpyHxqx7A4GhBW3DVuxMR0IpTkJ1Yc21NwOLhwb9kI1FzfsHPv69_I2sK9BeOo6J17ZssaOcIGMCVfI7Y6wh8yzaJKNCfxXI4KFRPQ_cZwakyRGJ9PsfWzYpHkSaT1J8zy9yab7XE-TJMrySutYg3CCxFoVL8uZWKn5fDkT6kEtnvH9Aw"
+}
