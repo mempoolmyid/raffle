@@ -1,0 +1,14 @@
+{
+ "type": "raffle-winner",
+ "announcementId": "ef8913cff612abcfc3c2c674cb3aa44250ef7fd8fc69de150b6113e114607a7c",
+ "drawBlockHeight": 980383,
+ "drawBlockHash": "000000000000000000015d33be268887d8ef45d4bf5c5638fc331703530d5f47",
+ "participantsHash": "d2db911ee5cc1c04dcef614e89ae20e469e62942f61959d259390b033ba9bdbe",
+ "finalSeed": "260a69cca8bfd3dbea9199a028f1b0c72704e2a1572af164491b44c44674f65e",
+ "winnersCount": 1,
+ "prizes": [],
+ "winners": [
+  "Bob"
+ ],
+ "archivedAt": "2026-12-16T22:18:00.490Z"
+}
