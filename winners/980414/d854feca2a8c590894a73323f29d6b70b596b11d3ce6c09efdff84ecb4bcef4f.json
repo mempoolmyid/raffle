@@ -1,0 +1,14 @@
+{
+ "type": "raffle-winner",
+ "announcementId": "d854feca2a8c590894a73323f29d6b70b596b11d3ce6c09efdff84ecb4bcef4f",
+ "drawBlockHeight": 980414,
+ "drawBlockHash": "00000000000000000001a9d38cd3252c299751d94bdef9426871cf9ce97d7b50",
+ "participantsHash": "b5d937ae9ba113744da30422cba60cdbaa7ca676e32ae419f61f6f768d12dd7f",
+ "finalSeed": "7f697274af6449a9632c00c9f4eaa1c02e65ff3c6731eb1de535d4f27e442f9e",
+ "winnersCount": 1,
+ "prizes": [],
+ "winners": [
+  "Hadi"
+ ],
+ "archivedAt": "2026-12-16T13:11:11.217Z"
+}
