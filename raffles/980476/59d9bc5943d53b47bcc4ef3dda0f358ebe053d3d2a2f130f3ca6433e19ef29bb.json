@@ -1,0 +1,16 @@
+{
+ "type": "raffle-announcement",
+ "announcementId": "59d9bc5943d53b47bcc4ef3dda0f358ebe053d3d2a2f130f3ca6433e19ef29bb",
+ "drawBlockHeight": 980476,
+ "announcedAtHeight": 980474,
+ "announcedAtHash": "00000000000000000001b9e85cca3bc53b772560e92c09989d7d621683f9e2f8",
+ "title": "ANOTHER TEST",
+ "participants": 10,
+ "participantsHash": "42b804495abee73a4876c86b292d257fab1fb59b79bdb05c984764c8d2636ea7",
+ "winnersCount": 1,
+ "prizes": [],
+ "configurationHash": "f398fb487a950d634c41ceb88df301945e80c05ac6bb7dea2e6cc101d4413a86",
+ "archivedAt": "2026-12-16T23:42:14.110Z",
+ "archivedAtTipHeight": 980475,
+ "raffleCode": "MMID1.ZYpBa4NAFIT_yjLnF1CTqLs3oYGU1rQkXkrJ4enu1gcbLTEm1NL_XiztqXOame_7hIdBWd7fxSBcYeBZzoszex_c4pqA8A7zin0_nLhVFQsIDzfuVFHbMQRuQTiw2HmrYpJp5i0HsepR3A2EUk6iaukuorbjIB0IhXR_18s4jB6EXX8OLrDai51GnqWtC6cfPvSzUPa9qOeWu7eZjawq94Ej4QYTEyaY1yPBwug8WmUpgX_ritDCIPqfuNYuXzcNL-tmvayzLFmnkdNJE2mda5vZNInTfOm1S3wOwgUGxe6p2m72qtocKnx9Aw"
+}
