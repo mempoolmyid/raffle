@@ -1,0 +1,16 @@
+{
+ "type": "raffle-announcement",
+ "announcementId": "d854feca2a8c590894a73323f29d6b70b596b11d3ce6c09efdff84ecb4bcef4f",
+ "drawBlockHeight": 980414,
+ "announcedAtHeight": 980413,
+ "announcedAtHash": "00000000000000000000df5fbb056d433d97a2bcac526ca243cf451fb6b92f94",
+ "title": "♻️ CCE.Cash 🎁 FREE RAFFLE 🎁 $30 in BTC!",
+ "postUrl": "https://bitcointalk.org/index.php?topic=5603036.0",
+ "participants": 10,
+ "participantsHash": "b5d937ae9ba113744da30422cba60cdbaa7ca676e32ae419f61f6f768d12dd7f",
+ "winnersCount": 1,
+ "prizes": [],
+ "configurationHash": "a74200d2392e9bf9f0fddc4b94363a3dc9cb0508baa6a97a157ab21fb1ddcb87",
+ "archivedAt": "2026-12-16T13:05:50.192Z",
+ "raffleCode": "MMID1.bYg7TsNAFEW3Yq4oX5yxxzZ4JIQSx-Yj0kR0UYpnOxOPcBzLmSR8RMEGoKZiG0jshg3AElAEJae5554HaCiMxxcjD4QtFDSbrtex1vW8t_VBaKGmGCw2axCGZskgJMZ2-x2ZJe9z2u1MA0JmbGdAODM1NwsQzrnc_4u64iUIl3zHmBF2UB7hHmo6I5RQ8bEIvIDAfyoJFRTEP5Q61HkuwqgMpCzjI_bzgovQjwr2A1noIPR0HuWxr-MABAuFz9ePr_cXJ0lSN-F15Xy_PT852SRNnckgy67S33AohWMaZ3idHICwgUJlbbtW_X5ubLEyjeX6xl11i75pyvmt21btqV21pjgJIyGFjFyBxx8"
+}
