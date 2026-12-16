@@ -1,0 +1,16 @@
+{
+ "type": "raffle-announcement",
+ "announcementId": "ef8913cff612abcfc3c2c674cb3aa44250ef7fd8fc69de150b6113e114607a7c",
+ "drawBlockHeight": 980383,
+ "announcedAtHeight": 980382,
+ "announcedAtHash": "000000000000000000017c2b6cdf124f285947803f16718bc6faf7f0db8df7ee",
+ "title": "🔸 SageSwap 🎁 FREE RAFFLE 🎁 $30 in BTC",
+ "postUrl": "https://bitcointalk.org/index.php?topic=5602270.msg67441955#msg67441955",
+ "participants": 8,
+ "participantsHash": "d2db911ee5cc1c04dcef614e89ae20e469e62942f61959d259390b033ba9bdbe",
+ "winnersCount": 1,
+ "prizes": [],
+ "configurationHash": "d58b67b43d302e4bcf9df26727b1693f4f2b5395e3903f334288dee80706b5e2",
+ "archivedAt": "2026-12-16T22:17:59.370Z",
+ "raffleCode": "MMID1.ZY3LSsNAAEV_JVxdTpuZyWOSAZE-EhXspnVXupg8Jhkak5DGVBQX_oAr9_0NP6ufIK0uBO_icjhcuK_QkFgs7uYMBAMktDLdqFNaV_lo4CBoIdeYVCbNQTBtEhDMVNdUIJir4SSjc8edqrcguOnUeXqbm8xgQ7CHZAQvkOsNQQYZBtQJHAL1i5yghAT9HyZSnvhpphl3NQ-80BUBdTTzBQuS1NdKC02zJMi0yE-XPSSOh88va6WKfLVXrXU8fLxb8TKKrOUkju-jH3HpUMvU1vRhBoInSJR93-6kbSemTxtT96rajpuusE2d5c_jtmyv-6Y16ZXnU84FHT_uCl-4Lgs97-IP4-0b"
+}
