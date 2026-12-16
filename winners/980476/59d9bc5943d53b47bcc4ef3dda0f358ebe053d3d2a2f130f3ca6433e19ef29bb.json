@@ -1,0 +1,14 @@
+{
+ "type": "raffle-winner",
+ "announcementId": "59d9bc5943d53b47bcc4ef3dda0f358ebe053d3d2a2f130f3ca6433e19ef29bb",
+ "drawBlockHeight": 980476,
+ "drawBlockHash": "000000000000000000013b19367f876f228aa7bba04aa955ed4b7cd8e35e402f",
+ "participantsHash": "42b804495abee73a4876c86b292d257fab1fb59b79bdb05c984764c8d2636ea7",
+ "finalSeed": "59fef91cb1c9a6c4832295c81029daee366103d5ecfb37975666e389b56bffcb",
+ "winnersCount": 1,
+ "prizes": [],
+ "winners": [
+  "Kwan Abdullah"
+ ],
+ "archivedAt": "2026-12-16T23:43:16.588Z"
+}
