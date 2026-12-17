@@ -1,0 +1,17 @@
+{
+ "type": "raffle-announcement",
+ "announcementId": "fe0f31387362d9ba0d4c15c7ef5d50df41abd38731fff1859cdd0a030595c3ad",
+ "drawBlockHeight": 980529,
+ "announcedAtHeight": 980522,
+ "announcedAtHash": "0000000000000000000053c012ef7427f207bde80c132b919b0e85067be26d58",
+ "title": "Example With The Announcement Post Format",
+ "postUrl": "https://t.me/raffleann/35",
+ "participants": 18,
+ "participantsHash": "7a9e3127869be720132179cdabad7363be547c7221cfd77d1e8b0bb231e2f772",
+ "winnersCount": 1,
+ "prizes": [],
+ "configurationHash": "80f0d23a37ee2dd52fa04650280a69ef0e1d5f065b498c9a8a3a58699c6bb980",
+ "archivedAt": "2026-12-17T06:16:53.332Z",
+ "archivedAtTipHeight": 980522,
+ "raffleCode": "MMID1.bZFBbttADEWvQvz1pJbkKra1c5ykKWo3QWLUiyALSqKqgUYzxmjkWikK9Bq9Xk4SSO2yXJEfH5-P4E9UyLDbfb6OoXBChoq1v_BcVUYuTgkUjsie8aTFe6Zv3H-v2UJhw13QYmhfO2-DG6U71p2Rge76XDwUdlzQtofCTctW0_3b7z9fhc0olKUWujUSinqyri0PTFfONdN47VptdUMHbRptuyn9SYtl-tSHkUReobDtC6aNc80YwEYPXNOjK2qGwr0dzrQx0ooN3YTrmR64qKVwI4DXDa2NnNmW08btYJj2riyhcMWDcZ6-sJXRaoxma5keuWv7rpMR5qCNoY34E9sgHV4UfiCLFV6RPb8olMhWyyhNVgr8r00UamSI_lPpvIjiRKrFx2RRJdEiL2UZFfE8yVfxKo9kmUaXi1ySyzJdQiEgw82Z26MROuhQ074WWlvreltM99KD6wLdOt9ygEKPDHUIxy6bzcKHVmZ_n8vWzuYpfr0D"
+}
