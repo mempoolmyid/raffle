@@ -1,0 +1,17 @@
+{
+ "type": "raffle-announcement",
+ "announcementId": "54a6b1cd4ac48ed280551b54e86222704fcb2fecbd31b1ac155dabce97999edf",
+ "drawBlockHeight": 980558,
+ "announcedAtHeight": 980522,
+ "announcedAtHash": "0000000000000000000053c012ef7427f207bde80c132b919b0e85067be26d58",
+ "title": "Everything is Match",
+ "postUrl": "https://t.me/raffleann/37",
+ "participants": 24,
+ "participantsHash": "2471a30295168084b71c64c80244d47f85cbc70713f3947f4244493258bb5deb",
+ "winnersCount": 1,
+ "prizes": [],
+ "configurationHash": "d69b8024cd31eb3e747ddf3621919ea3c1f0c5d123909b9a0895cf37588ce097",
+ "archivedAt": "2026-12-17T06:21:11.630Z",
+ "archivedAtTipHeight": 980522,
+ "raffleCode": "MMID1.bVLLbttADPwVYs6bWpbr2NbNT7hOhAZOEQQIcqAkylp0zQ1WG6VK0X8vZPdYnkiCwxkO-Bs1MuT5t80YBh0y1GzDTeC6dnLTpTB4Q_aCtZOzaLQqdG_PMFizox-9kwCDvThRpqXrOMgnDJ65sxJoGdS7CgY7q056OnDpixYGq9Cz0tY523qFwZGtMj14LQUG96ynNnqlZSehh0Eup4aV9u_VdfxBogTKy43_EOcu-F6Z1sG3w_YdF5aVVoGr2oeB_9gI02Pk-l-9dHWQytNeQpDAg2J7Hk64E-dkoNwGW9KylE4qPwDaxvWqNLR_XkUcfKPa053VEwyebBl9sExHXzgZVHyP0dOeQzWsO0jb2pJpxRe9jw2r0Mr3F_vWDfdMG3EnvpCtvYu0E2d_4dXgA9nY4BPZy6tBhWwxT6bTuQFf0zQ1aJAh-U9MJ2UyTqWefU1ndZrMikrmSTmepMVivCgSmU-T21kh6W01ncMgIsN2sDw2Vk9kW8o5lg0M3pGhifGtzUaj-OUso-t_sOpoMsOfvw"
+}
