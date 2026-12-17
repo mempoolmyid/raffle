@@ -1,0 +1,17 @@
+{
+ "type": "raffle-announcement",
+ "announcementId": "5818b8735c571ad9855a8bb8672568d0bb162d3d75101cd09d47c208d559acd9",
+ "drawBlockHeight": 980519,
+ "announcedAtHeight": 980513,
+ "announcedAtHash": "000000000000000000008782404ac96096a71f2d68725ebe94240315f91c30c7",
+ "title": "LAST TESTING BEFORE LIVE 2 WITH UNDELETED TELEGRAM POST",
+ "postUrl": "https://t.me/raffleann/30",
+ "participants": 10,
+ "participantsHash": "be3d230d1f2417f58a25e58a7c9ecf68090f1f1583e17c587d6e97a47434d93b",
+ "winnersCount": 1,
+ "prizes": [],
+ "configurationHash": "162b95ffdd5b42bd6890a6a31ff7a8718f770953e321dc008ecc683b786bf353",
+ "archivedAt": "2026-12-17T04:19:23.037Z",
+ "archivedAtTipHeight": 980513,
+ "raffleCode": "MMID1.bZBLb4JAGEX_ype76WasgA9gdj6mSgJohLYL4-KrDoGIgwXEtE3_e6Ptsnd1krs4yflCBokoCuY2BDpIZFzUvZqzrNS9zoHAGXKLWck101Qbo9sWAhG3uqJJ2XGtPyGwZGM4pzXXRwjE1Z1bXUJAldowxVXHtyss-ESrh1llTFVDIKmygmlTNU0BgdVVG0r5yDk3eXH3fDCFhTm8d0VzE4eXPTcUVTWXusFO4AppC3xCbncCB0jfs0a2L8B_OBDIIWH9M8_1nKE15L0_tvwxu3bmHMae64z0m_aHztAa2KPMt_cDa-9CoIVEOElSSlWSBvGCpupptVEUBi-KHHoN0iU9x3MVqlTNKVWhWmwmEa1XSQqBCyTytj03st9vH0-6_9uYjekPLHz_AA"
+}
