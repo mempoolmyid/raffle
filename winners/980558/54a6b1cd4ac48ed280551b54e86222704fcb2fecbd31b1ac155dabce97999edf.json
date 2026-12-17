@@ -1,0 +1,14 @@
+{
+ "type": "raffle-winner",
+ "announcementId": "54a6b1cd4ac48ed280551b54e86222704fcb2fecbd31b1ac155dabce97999edf",
+ "drawBlockHeight": 980558,
+ "drawBlockHash": "00000000000000000000b42a5caed9ba9a5755844c9ef88f133b387f09a49a88",
+ "participantsHash": "2471a30295168084b71c64c80244d47f85cbc70713f3947f4244493258bb5deb",
+ "finalSeed": "7ec599b9ccb0f4f74802424a0951ef467b251987c9183802e9c4c4ea803e1dfe",
+ "winnersCount": 1,
+ "prizes": [],
+ "winners": [
+  "Rhea Stafford"
+ ],
+ "archivedAt": "2026-12-17T15:14:17.582Z"
+}
