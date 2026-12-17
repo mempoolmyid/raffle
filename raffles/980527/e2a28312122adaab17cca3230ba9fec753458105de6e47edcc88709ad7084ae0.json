@@ -1,0 +1,17 @@
+{
+ "type": "raffle-announcement",
+ "announcementId": "e2a28312122adaab17cca3230ba9fec753458105de6e47edcc88709ad7084ae0",
+ "drawBlockHeight": 980527,
+ "announcedAtHeight": 980522,
+ "announcedAtHash": "0000000000000000000053c012ef7427f207bde80c132b919b0e85067be26d58",
+ "title": "Example Raffle With Broken/Fake Announcement Post",
+ "postUrl": "https://bitcointalk.org/index.php?topic=5602209.msg67425925#msg67425925",
+ "participants": 12,
+ "participantsHash": "bc5308846d4fea6584306e1ac54c8ea0d15d5b3fa1cb3b2f809a240e88c5072d",
+ "winnersCount": 1,
+ "prizes": [],
+ "configurationHash": "14d9561d6fcee3c9971a6a8e820758fadfe224abfde794a2e0b406a02349e6fa",
+ "archivedAt": "2026-12-17T06:12:42.986Z",
+ "archivedAtTipHeight": 980522,
+ "raffleCode": "MMID1.bZBBb9NAFIT_ymq4bhN7W8exJYSAUEBgVGGkHqoenu1ne2V713repHER_x2lcODAnOa7zCfNT7TIURSfDzE0TsjRkpUrobYd-epkoDEjf0BBYh2pklzwCzTuaRxYVOlHP3kHjWIdqVdlT23LAo0DnwOL-uZPNEDjC9mV1B2J2KV_YVlWp36wyHqZE3bqva97ocvYgZxbVWmni-orO1KfaOU_0LFr1Mcji7D4i5ik80Hd2u7I4gka5cyuZlEFhdDz04JHjSfkscYz8odHjQZ5to8Sk2rQ32o0euSI_pPkuo5iw216Y9LWRGnV8D6q42tTZXFWRbxPol1asdk1yR4aATk-nGmaR1bfX25U9zb06p34gd32lgZWb53zR1fzxC6oO78EaByRow9hXvLttrKh9tYFGoeNl25rXcPnzdzPb4Kfbf062UXGRNlmWrpdemOSzCSv_un49Rs"
+}
