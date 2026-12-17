@@ -1,0 +1,20 @@
+{
+ "type": "raffle-winner",
+ "announcementId": "08549fac33308bfd1e3a147921960b8abdc9c946b7606221c3853d5f63bba447",
+ "drawBlockHeight": 980504,
+ "drawBlockHash": "0000000000000000000029c4f44936bc5756eb1b78fa7a29e1889e4fcbcde28a",
+ "participantsHash": "1d018f941038edde3f347c431430fa4485a89ba2a2625c8f6dbc9c70be5b6ed9",
+ "finalSeed": "d14507c05d6147ba2016246f7358fac993c324eb51a33a70ab9998c573c8c083",
+ "winnersCount": 3,
+ "prizes": [
+  "15 USD in BTC",
+  "10 USD in BTC",
+  "5 USD in BTC"
+ ],
+ "winners": [
+  "Nadeem Millard",
+  "Dan Pratt",
+  "Cecilia Walton"
+ ],
+ "archivedAt": "2026-12-17T02:57:10.474Z"
+}
