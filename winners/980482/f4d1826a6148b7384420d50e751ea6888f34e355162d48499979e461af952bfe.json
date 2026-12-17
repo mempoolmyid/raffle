@@ -1,0 +1,14 @@
+{
+ "type": "raffle-winner",
+ "announcementId": "f4d1826a6148b7384420d50e751ea6888f34e355162d48499979e461af952bfe",
+ "drawBlockHeight": 980482,
+ "drawBlockHash": "00000000000000000001affcfabebf695802fb7868ebb1a53e08ba5eddfcbfa1",
+ "participantsHash": "5ec4dbac9d095577718b137cb55d1e7a851916cda8a1e7baa360d15d0c6ca3c2",
+ "finalSeed": "c409880255a948ed37e4e2e3430404f72acb81866ee13f3b69a395c2d6448c95",
+ "winnersCount": 1,
+ "prizes": [],
+ "winners": [
+  "Ramlah Teo"
+ ],
+ "archivedAt": "2026-12-17T00:11:10.784Z"
+}
