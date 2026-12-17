@@ -1,0 +1,21 @@
+{
+ "type": "raffle-announcement",
+ "announcementId": "08549fac33308bfd1e3a147921960b8abdc9c946b7606221c3853d5f63bba447",
+ "drawBlockHeight": 980504,
+ "announcedAtHeight": 980502,
+ "announcedAtHash": "00000000000000000000924385fad0fb113bcfdeed6d3acf09fd5859e9916256",
+ "title": "TEST ANNOUNCE WITH PRIZE",
+ "postUrl": "https://t.me/raffleann/25",
+ "participants": 10,
+ "participantsHash": "1d018f941038edde3f347c431430fa4485a89ba2a2625c8f6dbc9c70be5b6ed9",
+ "winnersCount": 3,
+ "prizes": [
+  "15 USD in BTC",
+  "10 USD in BTC",
+  "5 USD in BTC"
+ ],
+ "configurationHash": "5c011b7977cd64387c7c49f4033d515a0c777ffc91a3d320992c3abe0e6296da",
+ "archivedAt": "2026-12-17T02:42:34.204Z",
+ "archivedAtTipHeight": 980502,
+ "raffleCode": "MMID1.bVBJawIxGP0r4Z1jZ9ERJ7e6FJc6FReEFg-fJnGCMSMxKrb0v5ehvQh9p7cdHu8LGgLT6aifgOMKAU3GNzxpbVXjmoLjBPGBntoZa4ityYbKgaNHJti7Y11fVQd1rh1LF2mIDclJq-7gGFeOQlk5NlbOGbevW11f7cmxibK2rrwaa0LJhopCCY4-OTbzFAI4BvJmHJsYfyjpCI6CpFJHNjXWkpfgmF9Oygf2YsnRnhw2HDeIJsdnvTjJ2GrRZ8ax7rIHjiR-1A_xhkNC5J04i1sc9EdTjhIC8T_I01azk2mSsd4mSXO701Ip2ZZN2uk41zLrZLnK86SdZm1wBAgsB4sley6Kt1XRG7D1aDlks_nofQCOCwTKEE5nEUXh6aii3__JuSjN8P0D"
+}
