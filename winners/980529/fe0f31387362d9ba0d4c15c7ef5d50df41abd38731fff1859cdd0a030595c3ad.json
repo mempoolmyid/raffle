@@ -1,0 +1,14 @@
+{
+ "type": "raffle-winner",
+ "announcementId": "fe0f31387362d9ba0d4c15c7ef5d50df41abd38731fff1859cdd0a030595c3ad",
+ "drawBlockHeight": 980529,
+ "drawBlockHash": "000000000000000000013fe889eb3dc0d92b1a4d9c70dbb06ed3160bf2cb9a49",
+ "participantsHash": "7a9e3127869be720132179cdabad7363be547c7221cfd77d1e8b0bb231e2f772",
+ "finalSeed": "5d3c4bbdeb8913233a5bc343581ff4500aa698ae4197aac2fb53ffa451f376bc",
+ "winnersCount": 1,
+ "prizes": [],
+ "winners": [
+  "Lyla Todd"
+ ],
+ "archivedAt": "2026-12-17T08:26:15.169Z"
+}
