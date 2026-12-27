@@ -1,0 +1,14 @@
+{
+ "type": "raffle-winner",
+ "announcementId": "2efd16547698efc96de2dd2979bac86e63a1bc998920b386521a700810bd786d",
+ "drawBlockHeight": 981759,
+ "drawBlockHash": "000000000000000000016a50593e15a1153c3c8e16a01a90826dbfc4a465fa91",
+ "participantsHash": "c7e09961f5c7264df74448df591a79954cb0b53dd1ee7e8b0c399b843e7f48d4",
+ "finalSeed": "b23c9231c67b497f7597050f5c402b48e0147a6587573bfa74fc0db8b9099fd8",
+ "winnersCount": 1,
+ "prizes": [],
+ "winners": [
+  "Eko Saputra"
+ ],
+ "archivedAt": "2026-12-27T00:17:27.423Z"
+}
